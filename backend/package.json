@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test test/*.test.js",
     "start": "nodemon index.js",
     "seed": "node seed-admin.js"
   },
@@ -14,12 +14,13 @@
   "type": "commonjs",
   "dependencies": {
     "cors": "^2.8.6",
+    "dotenv": "^17.2.2",
     "express": "^5.2.1",
     "mongoose": "^9.9.2",
-    "multer": "^2.2.0",
-    "dotenv": "^17.2.2"
+    "multer": "^2.2.0"
   },
   "devDependencies": {
+    "mongodb-memory-server": "^12.0.0",
     "nodemon": "^3.1.14"
   }
 }
